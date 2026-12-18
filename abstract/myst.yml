@@ -32,10 +32,9 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: slides
       url: heagy-ground-borehole-em.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
